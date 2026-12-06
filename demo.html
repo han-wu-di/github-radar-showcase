@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Radar · 双日简报样例</title>
+  <style>
+    :root{color-scheme:light;--ink:#152b36;--muted:#49616a;--blue:#135e77;--line:#c5d1d3;--paper:#faf9f5}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+    main{max-width:1024px;margin:auto;padding:38px clamp(20px,5vw,60px) 42px}
+    header{border-top:5px solid var(--blue);padding-top:15px}
+    .mast,.period,.source,footer{font-size:.85rem;color:var(--muted)}
+    .mast{display:flex;justify-content:space-between;gap:16px;align-items:baseline;letter-spacing:.03em}
+    .mast strong{color:var(--blue);font-size:1rem}
+    h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:clamp(2.45rem,6vw,4.1rem);line-height:1.16;margin:30px 0 9px;letter-spacing:.01em}
+    .period{margin:0 0 26px}
+    .body{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:38px}
+    section{border-top:2px solid var(--ink)}
+    h2{font-size:.95rem;color:var(--blue);letter-spacing:.06em;margin:12px 0 6px}
+    article{padding:13px 0 15px;border-bottom:1px solid var(--line)}
+    h3{font-size:1.22rem;line-height:1.45;margin:0 0 6px}
+    p{margin:0 0 6px}
+    .source{margin:0}
+    details{margin:24px 0 14px;padding:12px 16px;background:#edf2f0;border-radius:4px}
+    summary{cursor:pointer;color:var(--blue);font-weight:650}
+    dl{display:grid;grid-template-columns:3em minmax(0,1fr);gap:6px 9px;margin-bottom:2px}
+    dt{font-weight:600}dd{margin:0}
+    footer{padding-top:5px}
+    @media(max-width:670px){.body{grid-template-columns:1fr;gap:22px}.mast{flex-wrap:wrap;gap:3px 12px}h1{margin-top:23px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="mast"><strong>GitHub Radar</strong><span>虚构数据演示</span></div>
+      <h1>两日简报</h1>
+      <p class="period">观察窗口 · 2026 年 6 月 10 日 09:00 至 12 日 09:00（北京时间）</p>
+    </header>
+    <div class="body">
+      <section aria-labelledby="stories">
+        <h2 id="stories">新闻速览</h2>
+        <article>
+          <h3>晴湾仪器馆开放温度标定体验</h3>
+          <p>晴湾简讯发布开放日安排，岸线手记随后介绍了同一场活动。两条报道归在同一事件下。</p>
+          <p class="source">来源 · 晴湾简讯、岸线手记</p>
+        </article>
+        <article>
+          <h3>折页资料室增开纸张修复体验</h3>
+          <p>这条活动时间在窗口内，场地和主题均与仪器馆活动不同，单独收录。</p>
+          <p class="source">来源 · 折页周刊</p>
+        </article>
+      </section>
+      <section aria-labelledby="projects">
+        <h2 id="projects">开源项目样例</h2>
+        <article>
+          <h3>纸桥目录</h3>
+          <p>将一批阅读笔记生成为可搜索的静态索引，适合放在课程资料首页。</p>
+          <p class="source">应用方向 · 知识整理</p>
+        </article>
+        <article>
+          <h3>潮汐量尺</h3>
+          <p>从小型时序表绘制趋势图，适合快速查看一轮传感器采样的变化。</p>
+          <p class="source">应用方向 · 数据可视化</p>
+        </article>
+      </section>
+    </div>
+    <details>
+      <summary>查看 4 条输入如何得到 2 条新闻</summary>
+      <dl>
+        <dt>N1</dt><dd>6 月 11 日 14:00，收入仪器馆开放日。</dd>
+        <dt>N2</dt><dd>6 月 11 日 16:00，并入同一事件，保留第二来源。</dd>
+        <dt>N3</dt><dd>6 月 12 日 07:30，单独收入纸张修复体验。</dd>
+        <dt>N4</dt><dd>6 月 10 日 08:00，比窗口起点早一小时，未收入本期。</dd>
+      </dl>
+    </details>
+    <footer>本页使用虚构消息与项目演示一期静态输出。</footer>
+  </main>
+</body>
+</html>
